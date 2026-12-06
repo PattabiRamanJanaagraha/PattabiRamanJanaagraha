@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Currently as Senior Android Engineer at [Janaagraha](https://www.janaagraha.org/i-change-my-city/), I built Android Apps such as Swachhata-MoHUA, Ama Sahara, IChangeMyCity, Public Eye- The Official BTP.
+Ex Senior Android Engineer at [Janaagraha](https://www.janaagraha.org/i-change-my-city/), I built Android Apps such as Swachhata-MoHUA, Ama Sahara, IChangeMyCity, Public Eye- The Official BTP.
 
 See all the apps i developed [Click here](https://play.google.com/store/apps/developer?id=Janaagraha)
 
